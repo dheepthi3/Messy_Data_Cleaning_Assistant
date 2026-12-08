@@ -113,3 +113,32 @@ A college project demonstrating Python programming, data preprocessing, data qua
 ## 📸 Application Screenshot
 
 ![Messy Data Cleaning Assistant Dashboard](screenshots/dashboard.png)
+
+## 📸 Project Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/01-dashboard.png)
+
+### 2. Data Upload
+![Data Upload](screenshots/02-data-upload.png)
+
+### 3. Automatic Data Cleaning
+![Automatic Cleaning](screenshots/03-data-cleaning.png)
+
+### 4. Manual Corrections
+![Manual Corrections](screenshots/04-manual-corrections.png)
+
+### 5. Data Quality Analysis
+![Data Quality](screenshots/05-data-quality.png)
+
+### 6. Data Visualization
+![Data Visualization](screenshots/06-visualizations.png)
+
+### 7. Audit Log
+![Audit Log](screenshots/07-audit-log.png)
+
+### 8. PDF Report
+![PDF Report](screenshots/08-pdf-report.png)
+
+### 9. Download Cleaned Dataset
+![Download Dataset](screenshots/09-download.png)
