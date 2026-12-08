@@ -110,9 +110,6 @@ A college project demonstrating Python programming, data preprocessing, data qua
 ---
 
 **Note:** Smart Data Analysis currently uses predefined Python rules and does not require an external AI API.
-## 📸 Application Screenshot
-
-![Messy Data Cleaning Assistant Dashboard](screenshots/dashboard.png)
 
 ## 📸 Project Screenshots
 
@@ -120,25 +117,25 @@ A college project demonstrating Python programming, data preprocessing, data qua
 ![Dashboard](screenshots/01-dashboard.png)
 
 ### 2. Data Upload
-![Data Upload](screenshots/02-data-upload.png)
+![Data Upload](screenshots/02-dashboard.png)
 
 ### 3. Automatic Data Cleaning
-![Automatic Cleaning](screenshots/03-data-cleaning.png)
+![Automatic Cleaning](screenshots/03-dashboard.png)
 
 ### 4. Manual Corrections
-![Manual Corrections](screenshots/04-manual-corrections.png)
+![Manual Corrections](screenshots/04-dashboard.png)
 
 ### 5. Data Quality Analysis
-![Data Quality](screenshots/05-data-quality.png)
+![Data Quality](screenshots/05-dashboard.png)
 
 ### 6. Data Visualization
-![Data Visualization](screenshots/06-visualizations.png)
+![Data Visualization](screenshots/06-dashboard.png)
 
 ### 7. Audit Log
-![Audit Log](screenshots/07-audit-log.png)
+![Audit Log](screenshots/07-dashboard.png)
 
 ### 8. PDF Report
-![PDF Report](screenshots/08-pdf-report.png)
+![PDF Report](screenshots/08-dashboard.png)
 
 ### 9. Download Cleaned Dataset
-![Download Dataset](screenshots/09-download.png)
+![Download Dataset](screenshots/09-dashboard.png)
