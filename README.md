@@ -110,3 +110,6 @@ A college project demonstrating Python programming, data preprocessing, data qua
 ---
 
 **Note:** Smart Data Analysis currently uses predefined Python rules and does not require an external AI API.
+## 📸 Application Screenshot
+
+![Messy Data Cleaning Assistant Dashboard](screenshots/dashboard.png)
