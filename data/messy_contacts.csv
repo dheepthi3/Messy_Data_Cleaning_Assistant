@@ -1,0 +1,124 @@
+record_id,full_name,phone,email,city,signup_date
+REC001,John Peter,91-9876543210,user@gmail.com,Chenai,03-25-2025
+REC002,Sneha Patel,91-9876543210,student@yahoo.com,Mumbai,2025-01-15
+REC003,John Peter,09876543210,missing-at.com,CHENNAI,2025-01-15
+REC004,  ASHOK KUMAR  ,+91 9876543210,student@yahoo.com,CHENNAI,"May 20, 2025"
+REC005,ananya rao,+91 9876543210,missing-at.com,Chennai,31/13/2025
+REC006,John Peter,09876543210,student@yahoo.com,Coimbatore,"May 20, 2025"
+REC007,Arun Raj,987 654 3210,person123@example.com,Chennai,15/02/2025
+REC008,  KAVYA R  ,98765-43210,contact@outlook.com,Coimbatore,15/02/2025
+REC009,Sneha Patel,9876543210,user@gmail.com,delhi,2025/04/10
+REC010,priya sharma,98765-43210,person123@example.com,Hyderabad,"May 20, 2025"
+REC011,Arun Raj,09876543210,test@gmail,chennai,"May 20, 2025"
+REC012,  PRIYA SHARMA  ,12345,user@gmail.com,Hydrabad,03-25-2025
+REC013,John Peter,+91 9876543210,,Hyderabad,31/13/2025
+REC014,Priya Sharma,+91 9876543210,test@gmail,chennai,invalid-date
+REC015,arun raj,+91 9876543210,person123@example.com,CHENNAI,invalid-date
+REC016,  PRIYA SHARMA  ,09876543210,contact@outlook.com,Hydrabad,31/13/2025
+REC017,Divya S,,contact@outlook.com,Bengaluru,15/02/2025
+REC018,John Peter,91-9876543210,test@gmail,mumbai,31/13/2025
+REC019,Priya Sharma,91-9876543210,missing-at.com,,15/02/2025
+REC020,  RAHUL VERMA  ,98765-43210,invalid-email,coimbatore,31/13/2025
+REC021,Kavya R,98765-43210,test@gmail,Mumbai,invalid-date
+REC022,Ashok Kumar,9876543210,person123@example.com,Mumbai,invalid-date
+REC023,Divya S,9876543210,contact@outlook.com,Hydrabad,
+REC024,  ANANYA RAO  ,91-9876543210,student@yahoo.com,delhi,2025/04/10
+REC025,karthik m,98765-43210,student@yahoo.com,coimbatore,15/02/2025
+REC026,Sneha Patel,12345,,mumbai,2025/04/10
+REC027,Ananya Rao,+91 9876543210,contact@outlook.com,Hydrabad,15/02/2025
+REC028,  VIJAY KUMAR  ,987 654 3210,user@gmail.com,Madurai,2025-01-15
+REC029,Priya Sharma,+91 9876543210,test@gmail,Bangalore,invalid-date
+REC030,john peter,9876543210,missing-at.com,Coimbatore,2025/04/10
+REC031,Karthik M,98765-43210,missing-at.com,coimbatore,"May 20, 2025"
+REC032,  ASHOK KUMAR  ,12345,test@gmail,Chenai,invalid-date
+REC033,Arun Raj,98765-43210,user@gmail.com,delhi,2025/04/10
+REC034,Rahul Verma,,user@gmail.com,coimbatore,31/13/2025
+REC035,arun raj,9876543210,missing-at.com,Bengaluru,invalid-date
+REC036,  JOHN PETER  ,91-9876543210,person123@example.com,Delhi,"May 20, 2025"
+REC037,Ananya Rao,98765-43210,student@yahoo.com,bangalore,invalid-date
+REC038,Rahul Verma,98765-43210,missing-at.com,,2025/04/10
+REC039,Ashok Kumar,987 654 3210,,Chenai,invalid-date
+REC040,  ARUN RAJ  ,+91 9876543210,user@gmail.com,Mumbai,"May 20, 2025"
+REC041,Priya Sharma,09876543210,test@gmail,CHENNAI,invalid-date
+REC042,Priya Sharma,91-9876543210,student@yahoo.com,Bangalore,2025/04/10
+REC043,Vijay Kumar,12345,contact@outlook.com,Bengaluru,invalid-date
+REC044,  ANANYA RAO  ,12345,student@yahoo.com,Coimbatore,invalid-date
+REC045,kavya r,98765-43210,test@gmail,bangalore,2025/04/10
+REC046,John Peter,12345,invalid-email,Hyderabad,
+REC047,Priya Sharma,9876543210,student@yahoo.com,Mumbai,03-25-2025
+REC048,  ASHOK KUMAR  ,+91 9876543210,missing-at.com,Mumbai,2025-01-15
+REC049,Priya Sharma,9876543210,student@yahoo.com,chennai,2025-01-15
+REC050,divya s,+91 9876543210,missing-at.com,CHENNAI,03-25-2025
+REC051,John Peter,,student@yahoo.com,Madurai,15/02/2025
+REC052,  KAVYA R  ,987 654 3210,,Madurai,2025/04/10
+REC053,Karthik M,9876543210,user@gmail.com,bangalore,31/13/2025
+REC054,Karthik M,09876543210,invalid-email,Hyderabad,2025/04/10
+REC055,kavya r,91-9876543210,test@gmail,chennai,31/13/2025
+REC056,  PRIYA SHARMA  ,91-9876543210,invalid-email,chennai,03-25-2025
+REC057,Priya Sharma,+91 9876543210,student@yahoo.com,,"May 20, 2025"
+REC058,Meena Devi,+91 9876543210,invalid-email,Bangalore,03-25-2025
+REC059,Meena Devi,9876543210,person123@example.com,Mumbai,2025/04/10
+REC060,  VIJAY KUMAR  ,91-9876543210,user@gmail.com,Chenai,"May 20, 2025"
+REC061,Ashok Kumar,987 654 3210,person123@example.com,CHENNAI,15/02/2025
+REC062,Rahul Verma,09876543210,invalid-email,Coimbatore,15/02/2025
+REC063,Karthik M,09876543210,student@yahoo.com,chennai,2025-01-15
+REC064,  KARTHIK M  ,987 654 3210,person123@example.com,mumbai,2025/04/10
+REC065,arun raj,91-9876543210,,Coimbatore,invalid-date
+REC066,Vijay Kumar,+91 9876543210,student@yahoo.com,Madurai,03-25-2025
+REC067,Sneha Patel,91-9876543210,missing-at.com,chennai,"May 20, 2025"
+REC068,  ASHOK KUMAR  ,,user@gmail.com,delhi,"May 20, 2025"
+REC069,Meena Devi,12345,user@gmail.com,Bengaluru,
+REC070,rahul verma,9876543210,missing-at.com,CHENNAI,31/13/2025
+REC071,Sneha Patel,12345,user@gmail.com,Hydrabad,15/02/2025
+REC072,  ANANYA RAO  ,9876543210,missing-at.com,chennai,2025/04/10
+REC073,John Peter,+91 9876543210,contact@outlook.com,delhi,31/13/2025
+REC074,Kavya R,98765-43210,student@yahoo.com,delhi,2025/04/10
+REC075,rahul verma,98765-43210,invalid-email,Delhi,invalid-date
+REC076,  PRIYA SHARMA  ,12345,invalid-email,,"May 20, 2025"
+REC077,Priya Sharma,+91 9876543210,missing-at.com,CHENNAI,"May 20, 2025"
+REC078,Arun Raj,9876543210,,Bangalore,15/02/2025
+REC079,Divya S,09876543210,student@yahoo.com,Delhi,invalid-date
+REC080,  VIJAY KUMAR  ,987 654 3210,missing-at.com,Delhi,31/13/2025
+REC081,Vijay Kumar,987 654 3210,test@gmail,Chennai,"May 20, 2025"
+REC082,Arun Raj,98765-43210,student@yahoo.com,Chenai,2025-01-15
+REC083,Priya Sharma,98765-43210,contact@outlook.com,Bangalore,"May 20, 2025"
+REC084,  SNEHA PATEL  ,91-9876543210,student@yahoo.com,delhi,31/13/2025
+REC085,arun raj,,contact@outlook.com,Madurai,2025-01-15
+REC086,Priya Sharma,98765-43210,person123@example.com,Coimbatore,2025-01-15
+REC087,Ashok Kumar,+91 9876543210,person123@example.com,delhi,31/13/2025
+REC088,  ARUN RAJ  ,09876543210,test@gmail,Bengaluru,"May 20, 2025"
+REC089,Kavya R,9876543210,missing-at.com,Coimbatore,2025-01-15
+REC090,priya sharma,9876543210,missing-at.com,Bangalore,invalid-date
+REC091,Divya S,+91 9876543210,,Bangalore,2025-01-15
+REC092,  ARUN RAJ  ,987 654 3210,person123@example.com,Hyderabad,
+REC093,Divya S,+91 9876543210,test@gmail,bangalore,31/13/2025
+REC094,Priya Sharma,12345,person123@example.com,Hyderabad,invalid-date
+REC095,karthik m,987 654 3210,student@yahoo.com,,15/02/2025
+REC096,  RAHUL VERMA  ,+91 9876543210,user@gmail.com,Coimbatore,31/13/2025
+REC097,Divya S,91-9876543210,person123@example.com,Coimbatore,invalid-date
+REC098,Kavya R,+91 9876543210,contact@outlook.com,Mumbai,invalid-date
+REC099,Kavya R,987 654 3210,invalid-email,Chenai,2025-01-15
+REC100,  MEENA DEVI  ,987 654 3210,student@yahoo.com,Mumbai,2025/04/10
+REC101,Divya S,987 654 3210,person123@example.com,Delhi,invalid-date
+REC102,Sneha Patel,,user@gmail.com,Mumbai,15/02/2025
+REC103,Karthik M,987 654 3210,contact@outlook.com,delhi,2025-01-15
+REC104,  ARUN RAJ  ,12345,,Hyderabad,2025/04/10
+REC105,john peter,9876543210,user@gmail.com,delhi,03-25-2025
+REC106,Rahul Verma,9876543210,user@gmail.com,mumbai,"May 20, 2025"
+REC107,Karthik M,987 654 3210,test@gmail,Hyderabad,03-25-2025
+REC108,  KARTHIK M  ,12345,invalid-email,Chenai,15/02/2025
+REC109,Arun Raj,09876543210,test@gmail,chennai,2025-01-15
+REC110,vijay kumar,09876543210,contact@outlook.com,bangalore,2025-01-15
+REC111,John Peter,98765-43210,missing-at.com,delhi,31/13/2025
+REC112,  PRIYA SHARMA  ,98765-43210,missing-at.com,Delhi,31/13/2025
+REC113,Karthik M,91-9876543210,invalid-email,delhi,03-25-2025
+REC114,Vijay Kumar,09876543210,student@yahoo.com,,31/13/2025
+REC115,karthik m,12345,missing-at.com,Bengaluru,
+REC116,  KARTHIK M  ,98765-43210,contact@outlook.com,Chennai,15/02/2025
+REC117,Karthik M,09876543210,,delhi,2025/04/10
+REC118,John Peter,09876543210,missing-at.com,bangalore,invalid-date
+REC119,Kavya R,,test@gmail,Bengaluru,03-25-2025
+REC120,  VIJAY KUMAR  ,987 654 3210,user@gmail.com,delhi,invalid-date
+REC005,ananya rao,+91 9876543210,missing-at.com,Chennai,31/13/2025
+REC010,priya sharma,98765-43210,person123@example.com,Hyderabad,"May 20, 2025"
+REC015,arun raj,+91 9876543210,person123@example.com,CHENNAI,invalid-date
